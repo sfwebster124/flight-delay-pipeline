@@ -1,0 +1,27 @@
+# Large local data and caches
+/raw/
+/processed/
+/cache/
+/notebook_outputs/
+/__pycache__/
+
+# Full-year outputs
+/fm15_full_year/raw/
+/fm15_full_year/processed/
+/fm15_full_year/cache/
+
+# Python cache and local envs
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS/editor cruft
+.DS_Store
+Thumbs.db
